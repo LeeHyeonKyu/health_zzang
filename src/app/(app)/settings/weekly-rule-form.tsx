@@ -47,7 +47,7 @@ export default function WeeklyRuleForm({ seasonId, weekStart, defaultValues }: P
       <div className="grid grid-cols-3 gap-2">
         <div>
           <label className="text-xs text-gray-500">목표 횟수</label>
-          <input name="target_count" type="number" min="1" defaultValue={defaultValues.target_count} required className="input-base" />
+          <input name="target_count" type="number" min="0" defaultValue={defaultValues.target_count} required className="input-base" />
         </div>
         <div>
           <label className="text-xs text-gray-500">미달 벌금(원)</label>

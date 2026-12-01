@@ -57,7 +57,7 @@ export default function CreateSeasonForm() {
           <div>
             <label className="text-xs text-gray-500 dark:text-gray-400">주간 목표</label>
             <div className="relative mt-1">
-              <input name="default_target_count" type="number" min="1" defaultValue="3" required className="input-base" />
+              <input name="default_target_count" type="number" min="0" defaultValue="3" required className="input-base" />
               <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-gray-400 dark:text-gray-500">회</span>
             </div>
           </div>

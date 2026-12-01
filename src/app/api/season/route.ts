@@ -16,7 +16,7 @@ export async function POST(request: NextRequest) {
   const body = await request.json();
   const { name, start_date, default_target_count, default_penalty_per_miss, default_reward_per_extra } = body;
 
-  if (!name || !start_date || !default_target_count || !default_penalty_per_miss) {
+  if (!name || !start_date || default_target_count == null || !default_penalty_per_miss) {
     return NextResponse.json({ error: { code: "MISSING_FIELDS", message: "필수 항목을 입력해주세요" } }, { status: 400 });
   }
 

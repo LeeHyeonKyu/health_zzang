@@ -9,7 +9,7 @@ export async function POST(request: NextRequest) {
   const body = await request.json();
   const { season_id, week_start, target_count, penalty_per_miss, reward_per_extra, progressive_penalty, progressive_step } = body;
 
-  if (!season_id || !week_start || !target_count || !penalty_per_miss) {
+  if (!season_id || !week_start || target_count == null || !penalty_per_miss) {
     return NextResponse.json({ error: { code: "MISSING_FIELDS", message: "필수 항목을 입력해주세요" } }, { status: 400 });
   }
 

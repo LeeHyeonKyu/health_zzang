@@ -225,7 +225,7 @@ function RuleInputs({ prefix, defaults }: { prefix: string; defaults: { target_c
       <div>
         <label className="text-xs text-gray-500 dark:text-gray-400 dark:text-gray-500">주간 목표</label>
         <div className="relative mt-1">
-          <input name={`${prefix}target_count`} type="number" min="1" defaultValue={defaults.target_count} required className="input-base" />
+          <input name={`${prefix}target_count`} type="number" min="0" defaultValue={defaults.target_count} required className="input-base" />
           <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-gray-400 dark:text-gray-500">회</span>
         </div>
       </div>
